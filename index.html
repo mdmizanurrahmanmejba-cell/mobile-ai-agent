@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="আপনার Mobile AI Agent Dashboard">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>আমার AI Agent</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><div class="logo">✦</div><div><h1>আমার AI Agent</h1><p>আপনার মোবাইল AI কর্মী</p></div></div>
+      <span class="status"><i></i> প্রস্তুত</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">MOBILE CONTROL CENTER</p>
+      <h2>আজ কী কাজ করব?</h2>
+      <p>বাংলায় লিখুন অথবা মাইক্রোফোনে বলে নির্দেশ দিন।</p>
+      <div class="input-wrap">
+        <textarea id="taskInput" rows="3" placeholder="যেমন: আমার জন্য একটি ই-কমার্স ওয়েবসাইটের পরিকল্পনা তৈরি করো..."></textarea>
+        <div class="input-actions">
+          <button id="micBtn" class="icon-btn" aria-label="ভয়েস ইনপুট">🎙️</button>
+          <button id="sendBtn" class="primary">কাজ পাঠান <span>➜</span></button>
+        </div>
+      </div>
+      <p id="voiceStatus" class="hint">মাইক্রোফোন ব্যবহার করতে Chrome-এ অনুমতি দিন।</p>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h3>কাজের বিভাগ</h3><span>আপনার টুলস</span></div>
+      <div class="tools">
+        <button class="tool" data-prompt="একটি ই-কমার্স ওয়েবসাইটের পূর্ণ পরিকল্পনা তৈরি করো।"><b>🛍️</b><strong>ই-কমার্স</strong><small>শপ ও পণ্য</small></button>
+        <button class="tool" data-prompt="আমার ওয়েবসাইটের জন্য একটি আধুনিক হোমপেজের কোড তৈরি করার পরিকল্পনা করো।"><b>💻</b><strong>কোডিং</strong><small>ওয়েব ডেভেলপমেন্ট</small></button>
+        <button class="tool" data-prompt="একটি ওয়েবসাইটের পরীক্ষা ও বাগ খোঁজার চেকলিস্ট তৈরি করো।"><b>🧪</b><strong>টেস্টিং</strong><small>ভুল যাচাই</small></button>
+        <button class="tool" data-prompt="আমার অনলাইন ব্যবসার জন্য অটোমেশন আইডিয়া তৈরি করো।"><b>⚙️</b><strong>অটোমেশন</strong><small>কাজ সহজ করা</small></button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h3>সাম্প্রতিক কাজ</h3><button id="clearBtn" class="text-btn">মুছুন</button></div>
+      <div id="taskList" class="task-list"><div class="empty">এখনো কোনো কাজ পাঠানো হয়নি।</div></div>
+    </section>
+
+    <section class="notice">
+      <b>প্রথম সংস্করণ</b>
+      <p>এটি আপনার AI Agent-এর মোবাইল ড্যাশবোর্ড ও PWA ভিত্তি। বাস্তব AI কোডিং, ব্রাউজার নিয়ন্ত্রণ ও সার্ভার অ্যাকশন পরের ধাপে নিরাপদ Backend-এর সঙ্গে যুক্ত হবে।</p>
+    </section>
+    <footer>আপনার নিয়ন্ত্রণে • Mobile-first PWA</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
